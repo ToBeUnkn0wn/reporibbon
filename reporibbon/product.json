@@ -1,0 +1,1 @@
+{"slug":"reporibbon","title":"RepoRibbon · GitHub language cards for your README","description":"Make a self-updating SVG language card from a public GitHub profile or repository. Preview three layouts, copy Markdown or download the SVG for free.","routes":["/api/*","/r/*"],"database":"reporibbon-live"}

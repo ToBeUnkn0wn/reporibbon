@@ -1,0 +1,8 @@
+.local/
+node_modules/
+deploy/
+.wrangler/
+.env*
+.dev.vars*
+wrangler.json
+*.tsbuildinfo

@@ -1,0 +1,14 @@
+{
+  "name": "reporibbon-renderer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Render a fixed-size language SVG from a public GitHub profile or repository.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test tests/ribbon.test.mjs"
+  },
+  "license": "MIT"
+}
